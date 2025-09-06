@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karak - Global Connectivity</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            color: white;
+            background-image: url('');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6); /* Dark overlay for readability */
+            z-index: -1;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+        }
+        h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            animation: fadeInDown 1s ease-out;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        #about {
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            margin: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        #what-we-do {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        #link-tree {
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            margin: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        #contact {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        .link-item {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border: 1px solid white;
+            border-radius: 5px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .link-item:hover {
+            background-color: white;
+            color: black;
+            transform: scale(1.1);
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        input, textarea, button {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid white;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+        button {
+            background-color: white;
+            color: black;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #ccc;
+        }
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Parallax effect simulation */
+        section {
+            background-attachment: fixed;
+        }
+        /* Navigation bar styles */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            padding: 10px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            transition: color 0.3s ease;
+        }
+        nav ul li a:hover {
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#what-we-do">What We Do</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+    <header>
+        <h1>Karak</h1>
+        <p>Connecting the World in Unprecedented Ways</p>
+    </header>
+
+    <section id="about">
+        <h2>What is Karak?</h2>
+        <p>Kark is a software company that dabbles in various fields and produces the BEST out come on the required task.</p>
+    </section>
+
+    <section id="what-we-do">
+        <h2>What Does Karak Do?</h2>
+        <p>Since the launch of its debut studio game, Skyward, KARAK has been overwhelmed by the unwavering support from its global commuvnity. The enthusiasm and loyalty of our users have fueled our growth and inspired us to push the boundaries of what’s possible. This restructuring empowers us to streamline our offerings, enhance client experiences, and continue innovating at the forefront of technology and gaming.
+Introducing KARAK’s New Divisions
+
+
+KARAK Software: This division will spearhead the development of bespoke software solutions, ranging from in-house applications and system prototypes to dynamic websites, mobile applications, and digital marketing tools such as advertising microsites and event invitations. KARAK Software is poised to deliver scalable, high-performance solutions tailored to the unique needs of businesses and individuals, leveraging the latest advancements in software engineering and UI/UX design.
+
+
+KARAK Studios: Dedicated to crafting immersive gaming experiences, KARAK Studios will focus exclusively on in-house game development. Following the success of Skyward, the studio is hard at work on the highly anticipated second installment of the SNAFU series, set to launch on the Google Play Store and Apple App Store. Gamers are invited to follow KARAK Studios for exclusive updates, sneak peeks, and release announcements.
+
+KARAK Scholars: In an exciting new venture, KARAK has partnered with Azinza Tech to launch KARAK Scholars, a personalized one-on-one programming and coding tutoring program designed for students ages 8 to 18. This initiative aims to empower the next generation of tech innovators with tailored, hands-on learning experiences. KARAK Scholars is currently in the final stages of development and will soon be available to the public. Interested families are encouraged to reach out for more details.
+
+
+Our Vision for the Future
+This restructuring marks a pivotal moment for KARAK as it scales its operations to meet the growing demand for innovative software, captivating games, and accessible tech education. By aligning its expertise into specialized channels, KARAK is better positioned to deliver unparalleled value to its clients, partners, and community.
+We are deeply grateful for the support that has brought us to this point. With KARAK Software, KARAK Studios, and KARAK Scholars, we’re not just building technology—we’re shaping the future of how people connect, play, and learn.
+
+For more information about KARAK’s new divisions or to explore partnership opportunities, please visit [website URL] or contact karaksoftwares or 0731003361. Stay tuned for updates on the SNAFU series and the public rollout of KARAK Scholars.</p>
+    </section>
+
+    <section id="link-tree">
+        <h2>Link Tree</h2>
+        <p>Explore our resources and connect with us through these links:</p>
+       <a href="https://linktr.ee/karakexe" class="link-item" targert="_blank">linktree</a>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions or want to get in touch? Reach out to us via the form below or email us at karaksoftwares@gmail.com</p>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <script>
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Form submission handler (placeholder)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
